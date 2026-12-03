@@ -55,7 +55,7 @@ GTQid(그래픽기술자격 인디자인) 실기 기출문제와 응시 종목 �
 
 ## 문의
 
-사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-gtqid/issues) 에 글로 남겨 주세요.
+사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-gtqid/issues) 에 글로 남깁니다.
 
 글을 남기려면 GitHub 로그인이 필요합니다.
 
